@@ -21,7 +21,6 @@ const texts = [
     "Love youuu",
     "miss youu so much sayangkuuu",
     "My greatest blessing",
-    
     "My Happiness",
     "You Are My Home",
 
