@@ -12,15 +12,19 @@ const images = [
 const texts = [
 
     "Stay With Me ❤️",
+    "sayangkuu cintakuu",
+    "duniakuuu",
     "Only You",
     "Forever",
     "Always Together",
     "You Mean Everything",
-    "Love",
+    "Love youuu",
+    "miss youu so much sayangkuuu",
+    "My greatest blessing",
+    
     "My Happiness",
-    "Best Memories",
     "You Are My Home",
-    "Endless Love"
+
 
 ];
 
