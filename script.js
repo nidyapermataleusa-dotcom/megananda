@@ -1,12 +1,12 @@
 const images = [
 
-    "images/1.jpg",
-    "images/2.jpg",
-    "images/3.jpg",
-    "images/4.jpg",
-    "images/5.jpg",
-    "images/6.jpg"
-
+    "nanda(1).jpeg",
+    "nanda(2).jpeg",
+    "nanda(3).jpeg",
+    "nanda(4).jpeg",
+    "nanda(5).jpeg",
+    "nanda(6).jpeg",
+    "nanda(7).jpeg"
 ];
 
 const texts = [
